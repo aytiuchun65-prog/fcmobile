@@ -1,0 +1,13 @@
+{
+  "name": "fc-mobile-web-platform",
+  "version": "1.0.0",
+  "description": "EA Sports FC Mobile Web Game & Companion Platform with 60 FPS Canvas Pitch, Pack Walkouts, Squad Builder, and Live Transfer Market",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
